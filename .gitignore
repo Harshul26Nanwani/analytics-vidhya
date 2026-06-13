@@ -1,0 +1,25 @@
+# Secrets
+.env
+
+# Dataset & vector index (large files — download/build locally)
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# QA slide images
+slide-*.jpg
+
+# OS
+.DS_Store
+Thumbs.db
